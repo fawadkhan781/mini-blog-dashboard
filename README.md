@@ -1,6 +1,6 @@
 # Mini Blog Dashboard
 
-**Junior PHP Developer Practical Assessment**
+**PHP Practical Assessment**
 
 ## Description
 A simple Blog Dashboard built with PHP, MySQL, jQuery & Bootstrap. Allows creating, listing, searching, sorting, and deleting posts.
